@@ -1,2 +1,31 @@
-# textexpander-migration-kit
-Open-source TextExpander CSV/XML migration scripts, placeholder mapping rules, and 2026-2027 Mac team renewal TCO benchmarks (CC BY 4.0).
+# TextExpander Migration Kit (2026-2027)
+
+Open-source CLI converters, format mapping tables, and 3-year Team Renewal Total Cost of Ownership (TCO) data for individuals and Mac teams migrating off TextExpander's per-seat subscription pricing.
+
+- **Web Converter (no install):** [slashtype.co/snippet-converter](https://slashtype.co/snippet-converter?utm_source=github-te-kit)
+- **TextExpander Alternative Comparison:** [slashtype.co/textexpander-alternative](https://slashtype.co/textexpander-alternative?utm_source=github-te-kit)
+- **Flat-Rate Team Plan ($240/yr for up to 25 Macs):** [slashtype.co/teams](https://slashtype.co/teams?utm_source=github-te-kit)
+- **Direct Notarized Mac App (.dmg):** [Download Slashtype for Mac](https://slashtype.co/download/Slashtype.dmg) (or `brew install --cask founden-bot/slashtype/slashtype`)
+
+## 2026-2027 3-Year Cost Comparison (TextExpander vs Slashtype)
+
+| Team Size | TextExpander Annual | TextExpander 3-Year | Slashtype 3-Year | 3-Year Savings |
+|---|---:|---:|---:|---:|
+| 1 Solo User (1-5 Macs) | $47.88/yr | $143.64 | $39 once (lifetime) | $104.64 (72.8%) |
+| 5-Seat Team | $597.60/yr | $1,792.80 | $720 ($240/yr flat) | $1,072.80 (59.8%) |
+| 10-Seat Support / Recruiting Team | $1,195.20/yr | $3,585.60 | $720 ($240/yr flat) | $2,865.60 (79.9%) |
+| 25-Seat Ops / Clinic Team | $2,988.00/yr | $8,964.00 | $720 ($240/yr flat) | $8,244.00 (92.0%) |
+
+Full CSV dataset: [`data/textexpander-3yr-tco-2027.csv`](data/textexpander-3yr-tco-2027.csv).
+
+## CLI Usage
+
+```bash
+python3 te_convert.py my-textexpander-export.csv --format csv --prefix / > slashtype-ready.csv
+python3 te_convert.py my-textexpander-export.csv --format raycast > raycast-snippets.json
+python3 te_convert.py my-textexpander-export.csv --format espanso > base.yml
+```
+
+## License
+
+Code: MIT. Datasets & migration tables: CC BY 4.0 (attribution to [Slashtype](https://slashtype.co)).
