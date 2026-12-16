@@ -41,3 +41,12 @@ Use the same cloud-synced snippet library across macOS, launchers, and browsers:
 - **Microsoft Edge Add-ons (Windows, Linux, macOS)**: https://microsoftedge.microsoft.com/addons/detail/lpmliicfbpblhgjpckomlainmdkkcbbp
 - **Browser Extension Overview**: https://slashtype.co/browser-extension?utm_source=github
 - **Free Zero-Login Snippet Converter (TextExpander, Raycast, Alfred, Espanso, aText, macOS .plist)**: https://slashtype.co/snippet-converter?utm_source=github
+
+## Mac Team Guides by Workflow
+
+- **HubSpot & Salesforce SDR Teams:** [Text Expander for HubSpot & Salesforce on Mac](https://slashtype.co/hubspot-text-expander-mac)
+- **Zendesk & Intercom Support Teams:** [Text Expander for Zendesk & Intercom on Mac](https://slashtype.co/zendesk-text-expander-mac)
+- **Recruiting & ATS Teams:** [Best Text Expander for Recruiters on Mac](https://slashtype.co/recruiting-text-expander-mac)
+- **Epic EHR & Clinical Charting:** [Local-First Text Expander for Epic EHR on Mac](https://slashtype.co/epic-ehr-text-expander-mac)
+- **Real Estate Agents & Brokerages:** [Best Text Expander for Real Estate on Mac](https://slashtype.co/real-estate-text-expander-mac)
+- **Slack on Mac:** [Text Expander for Slack on Mac](https://slashtype.co/slack-text-expander-mac)
