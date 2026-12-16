@@ -29,3 +29,15 @@ python3 te_convert.py my-textexpander-export.csv --format espanso > base.yml
 ## License
 
 Code: MIT. Datasets & migration tables: CC BY 4.0 (attribution to [Slashtype](https://slashtype.co)).
+## Official Slashtype Install Channels
+
+Use the same cloud-synced snippet library across macOS, launchers, and browsers:
+
+- **macOS App (Apple Developer ID signed & notarized)**: https://slashtype.co/download/Slashtype.dmg?utm_source=github
+- **Homebrew Cask**: `brew install --cask founden-bot/slashtype/slashtype`
+- **Raycast Store Extension**: https://www.raycast.com/slashtype/slashtype
+- **Alfred Workflow**: https://slashtype.co/download/Slashtype.alfredworkflow?utm_source=github
+- **Firefox Add-ons (Windows, Linux, macOS)**: https://addons.mozilla.org/addon/slashtype-text-expander/
+- **Microsoft Edge Add-ons (Windows, Linux, macOS)**: https://microsoftedge.microsoft.com/addons/detail/lpmliicfbpblhgjpckomlainmdkkcbbp
+- **Browser Extension Overview**: https://slashtype.co/browser-extension?utm_source=github
+- **Free Zero-Login Snippet Converter (TextExpander, Raycast, Alfred, Espanso, aText, macOS .plist)**: https://slashtype.co/snippet-converter?utm_source=github
