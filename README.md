@@ -1,5 +1,6 @@
 # TextExpander Migration Kit (2026-2027)
 
+> **Now Live on Setapp & Official Extensions (Dec 2026):** [Slashtype for Mac is live on Setapp](https://setapp.com/apps/slashtype) (full unlimited library included with Setapp), direct download ($39 once for life on 5 Macs, or $240/yr flat for 25-Mac teams at [slashtype.co](https://slashtype.co)), [Official Raycast Store Extension](https://www.raycast.com/slashtype/slashtype), [Alfred Workflow](https://slashtype.co/alfred-snippets), and [open-source Edge & Firefox browser extensions](https://slashtype.co/browser-extension).
 Open-source CLI converters, format mapping tables, and 3-year Team Renewal Total Cost of Ownership (TCO) data for individuals and Mac teams migrating off TextExpander's per-seat subscription pricing.
 
 - **Web Converter (no install):** [slashtype.co/snippet-converter](https://slashtype.co/snippet-converter?utm_source=github-te-kit)
