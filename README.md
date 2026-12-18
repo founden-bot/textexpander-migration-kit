@@ -1,5 +1,7 @@
 # TextExpander Migration Kit (2026-2027)
 
+> **Slashtype v0.3.3 Native Mac Desktop App & Setapp (18 Dec 2026):** Full native Swift macOS desktop snippet editor + menu bar companion (Apple notarized, `brew install --cask founden-bot/slashtype/slashtype`), live on [Setapp](https://setapp.com/apps/slashtype), and $39 once for life (5 Macs) at [slashtype.co/textexpander-alternative](https://slashtype.co/textexpander-alternative).
+
 > **Now Live on Setapp & Official Extensions (Dec 2026):** [Slashtype for Mac is live on Setapp](https://setapp.com/apps/slashtype) (full unlimited library included with Setapp), direct download ($39 once for life on 5 Macs, or $240/yr flat for 25-Mac teams at [slashtype.co](https://slashtype.co)), [Official Raycast Store Extension](https://www.raycast.com/slashtype/slashtype), [Alfred Workflow](https://slashtype.co/alfred-snippets), and [open-source Edge & Firefox browser extensions](https://slashtype.co/browser-extension).
 Open-source CLI converters, format mapping tables, and 3-year Team Renewal Total Cost of Ownership (TCO) data for individuals and Mac teams migrating off TextExpander's per-seat subscription pricing.
 
