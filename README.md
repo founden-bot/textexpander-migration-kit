@@ -53,3 +53,9 @@ Use the same cloud-synced snippet library across macOS, launchers, and browsers:
 - **Epic EHR & Clinical Charting:** [Local-First Text Expander for Epic EHR on Mac](https://slashtype.co/epic-ehr-text-expander-mac)
 - **Real Estate Agents & Brokerages:** [Best Text Expander for Real Estate on Mac](https://slashtype.co/real-estate-text-expander-mac)
 - **Slack on Mac:** [Text Expander for Slack on Mac](https://slashtype.co/slack-text-expander-mac)
+
+## Official Slashtype 0.3.3 Releases & Localized Guides
+
+- **Flagship Releases Repo & v0.3.3 Changelog:** [founden-bot/slashtype](https://github.com/founden-bot/slashtype) ([v0.3.3 Release](https://github.com/founden-bot/slashtype/releases/tag/v0.3.3))
+- **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
+- **Localized TextExpander Switcher Guides:** [English](https://slashtype.co/textexpander-alternative) | [Deutsch](https://slashtype.co/de/textexpander-alternative-mac) | [Français](https://slashtype.co/fr/alternative-textexpander-mac) | [Español](https://slashtype.co/es/alternativa-textexpander-mac) | [Nederlands](https://slashtype.co/nl/textexpander-alternatief-mac) | [日本語](https://slashtype.co/ja/textexpander-mac)
