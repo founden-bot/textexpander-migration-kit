@@ -5,17 +5,18 @@
 <style>body{font-family:-apple-system,BlinkMacSystemFont,'IBM Plex Sans',sans-serif;max-width:860px;margin:40px auto;padding:0 20px;background:#F7F5F0;color:#1C1917;line-height:1.6}a{color:#BE301A}table{width:100%;border-collapse:collapse;margin:20px 0;background:#fff}th,td{border:1px solid #d6d3d1;padding:10px 12px;text-align:left}th{background:#1C1917;color:#fff}code,pre{background:#ede9e0;padding:2px 6px;border-radius:4px;font-family:'JetBrains Mono',monospace}pre{padding:14px;overflow:auto}.cta{display:inline-block;background:#BE301A;color:#fff;padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:600;margin-right:10px}</style>
 </head><body>
 <h1>TextExpander Migration Kit (2026-2027)</h1>
-<p>Open-source Python migration scripts, CSV field-mapping specifications, and verified 3-year Total Cost of Ownership comparisons for Mac solo users and teams switching away from TextExpander's $9.96/user/month Business plan.</p>
-<p><a class="cta" href="https://slashtype.co/textexpander-alternative?utm_source=ghpages-te-kit">Compare Slashtype vs TextExpander</a> <a class="cta" style="background:#1C1917" href="https://slashtype.co/snippet-converter?utm_source=ghpages-te-kit">Open Free Browser Converter</a></p>
-<h2>3-Year Team Renewal Cost Comparison</h2>
-<table><thead><tr><th>Team Size</th><th>TextExpander Business (3-Yr)</th><th>Slashtype Flat-Rate (3-Yr)</th><th>3-Year Savings</th></tr></thead><tbody>
-<tr><td>Solo (up to 5 Macs)</td><td>$143.64</td><td>$39 once (lifetime)</td><td>$104.64 (72.8%)</td></tr>
-<tr><td>5 Seats</td><td>$1,792.80</td><td>$720 ($240/yr flat)</td><td>$1,072.80 (59.8%)</td></tr>
-<tr><td>10 Seats</td><td>$3,585.60</td><td>$720 ($240/yr flat)</td><td>$2,865.60 (79.9%)</td></tr>
-<tr><td>25 Seats</td><td>$8,964.00</td><td>$720 ($240/yr flat)</td><td>$8,244.00 (92.0%)</td></tr>
+<p>Open-source Python migration scripts, CSV field-mapping specifications, and three-year cost estimates for Mac solo users and teams switching away from TextExpander's $120 per user annual Business plan.</p>
+<p><a class="cta" href="https://slashtype.co/textexpander-alternative?utm_source=ghpages-te-kit#check-snippets">Check your TextExpander export</a> <a class="cta" style="background:#1C1917" href="https://slashtype.co/snippet-converter?utm_source=ghpages-te-kit">Open Free Browser Converter</a></p>
+<p>Start with one group. In the browser, %clipboard becomes {clipboard} and %| becomes {cursor}. Fill-in prompts stay literal. Check them before importing. The command-line tool below takes CSV.</p><h2>Three-year cost comparison</h2>
+<p>Annual US list prices checked 20 December 2026. TextExpander Pro is $60 per year for one person. Business is $120 per person per year. We compare one Mac per teammate, with prices held constant for three years. The solo comparison uses the $39 one-time purchase.</p>
+<table><thead><tr><th>Team Size</th><th>TextExpander (3-Yr)</th><th>Slashtype Flat-Rate (3-Yr)</th><th>3-Year Savings</th></tr></thead><tbody>
+<tr><td>Solo (up to 5 Macs)</td><td>$180</td><td>$39 once (lifetime)</td><td>$141 (78.3%)</td></tr>
+<tr><td>5 Seats</td><td>$1,800</td><td>$720 ($240/yr flat)</td><td>$1,080 (60.0%)</td></tr>
+<tr><td>10 Seats</td><td>$3,600</td><td>$720 ($240/yr flat)</td><td>$2,880 (80.0%)</td></tr>
+<tr><td>25 Seats</td><td>$9,000</td><td>$720 ($240/yr flat)</td><td>$8,280 (92.0%)</td></tr>
 </tbody></table>
 <h2>Quick CLI Conversion</h2>
-<pre>curl -fsSLO https://raw.githubusercontent.com/founden-bot/textexpander-migration-kit/main/te_convert.py
+<pre style="overflow:auto">curl -fsSLO https://raw.githubusercontent.com/founden-bot/textexpander-migration-kit/main/te_convert.py
 python3 te_convert.py export.csv --format csv --prefix / &gt; ready.csv</pre>
 <p>Source &amp; CSV dataset: <a href="https://github.com/founden-bot/textexpander-migration-kit">github.com/founden-bot/textexpander-migration-kit</a> | Native Swift Mac App: <a href="https://slashtype.co/teams?utm_source=ghpages-te-kit">slashtype.co/teams</a></p>
 </body></html>
