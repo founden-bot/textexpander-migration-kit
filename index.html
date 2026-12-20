@@ -2,18 +2,40 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TextExpander Migration Kit & 2027 Team TCO Comparison | Slashtype Open Resources</title>
 <meta name="description" content="Migrate TextExpander CSV exports to Slashtype, Raycast, or Espanso and compare 3-year per-seat TextExpander Business costs vs $240/yr flat Team pricing.">
-<style>body{font-family:-apple-system,BlinkMacSystemFont,'IBM Plex Sans',sans-serif;max-width:860px;margin:40px auto;padding:0 20px;background:#F7F5F0;color:#1C1917;line-height:1.6}a{color:#BE301A}table{width:100%;border-collapse:collapse;margin:20px 0;background:#fff}th,td{border:1px solid #d6d3d1;padding:10px 12px;text-align:left}th{background:#1C1917;color:#fff}code,pre{background:#ede9e0;padding:2px 6px;border-radius:4px;font-family:'JetBrains Mono',monospace}pre{padding:14px;overflow:auto}.cta{display:inline-block;background:#BE301A;color:#fff;padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:600;margin-right:10px}</style>
+<style>body{font-family:-apple-system,BlinkMacSystemFont,'IBM Plex Sans',sans-serif;max-width:860px;margin:40px auto;padding:0 20px;background:#F7F5F0;color:#1C1917;line-height:1.6}a{color:#BE301A}table{width:100%;border-collapse:collapse;margin:20px 0;background:#fff}th,td{border:1px solid #d6d3d1;padding:10px 12px;text-align:left}th{background:#1C1917;color:#fff}code,pre{background:#ede9e0;padding:2px 6px;border-radius:4px;font-family:'JetBrains Mono',monospace}pre{padding:14px;overflow:auto}.cta{display:inline-block;background:#BE301A;color:#fff;padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:600;margin-right:10px}
+body{margin:32px auto;overflow-wrap:anywhere}
+h1,h2{line-height:1.2;text-wrap:balance}
+.cta{margin:0 6px 8px 0;max-width:100%;box-sizing:border-box}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+a.cta:focus-visible{outline-color:#1C1917}
+th[scope="row"]{background:#fff;color:inherit}
+.column{display:none}
+@media(max-width:720px){
+  body{margin:22px auto;padding:0 16px}
+  h1{font-size:1.6rem}
+  h2{font-size:1.25rem}
+  table,tbody,tr,th,td{display:block}
+  table{background:none}
+  thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  tr{border-radius:12px;background:white;border:1px solid #d6d3d1;margin-bottom:12px}
+  td,th[scope="row"]{background:none;padding:9px 14px;border:0}
+  td{border-top:1px solid #ede9e0;font-variant-numeric:tabular-nums}
+  th[scope="row"]{font-size:1.1rem}
+  .column{display:block;font-size:.81rem;color:#57534e}
+  .cta{display:block;margin-right:0;text-align:center}
+}
+</style>
 </head><body>
 <h1>TextExpander Migration Kit (2026-2027)</h1>
 <p>Open-source Python migration scripts, CSV field-mapping specifications, and three-year cost estimates for Mac solo users and teams switching away from TextExpander's $120 per user annual Business plan.</p>
 <p><a class="cta" href="https://slashtype.co/textexpander-alternative?utm_source=ghpages-te-kit#check-snippets">Check your TextExpander export</a> <a class="cta" style="background:#1C1917" href="https://slashtype.co/snippet-converter?utm_source=ghpages-te-kit">Open Free Browser Converter</a></p>
 <p>Start with one group. In the browser, %clipboard becomes {clipboard} and %| becomes {cursor}. Fill-in prompts stay literal. Check them before importing. The command-line tool below takes CSV.</p><h2>Three-year cost comparison</h2>
 <p>Annual US list prices checked 20 December 2026. TextExpander Pro is $60 per year for one person. Business is $120 per person per year. We compare one Mac per teammate, with prices held constant for three years. The solo comparison uses the $39 one-time purchase.</p>
-<table><thead><tr><th>Team Size</th><th>TextExpander (3-Yr)</th><th>Slashtype Flat-Rate (3-Yr)</th><th>3-Year Savings</th></tr></thead><tbody>
-<tr><td>Solo (up to 5 Macs)</td><td>$180</td><td>$39 once (lifetime)</td><td>$141 (78.3%)</td></tr>
-<tr><td>5 Seats</td><td>$1,800</td><td>$720 ($240/yr flat)</td><td>$1,080 (60.0%)</td></tr>
-<tr><td>10 Seats</td><td>$3,600</td><td>$720 ($240/yr flat)</td><td>$2,880 (80.0%)</td></tr>
-<tr><td>25 Seats</td><td>$9,000</td><td>$720 ($240/yr flat)</td><td>$8,280 (92.0%)</td></tr>
+<table><thead><tr><th scope="col">Team Size</th><th scope="col">TextExpander (3-Yr)</th><th scope="col">Slashtype Flat-Rate (3-Yr)</th><th scope="col">3-Year Savings</th></tr></thead><tbody>
+<tr><th scope="row">Solo (up to 5 Macs)</th><td><span class="column" aria-hidden="true">TextExpander (3-Yr)</span>$180</td><td><span class="column" aria-hidden="true">Slashtype Flat-Rate (3-Yr)</span>$39 once (lifetime)</td><td><span class="column" aria-hidden="true">3-Year Savings</span>$141 (78.3%)</td></tr>
+<tr><th scope="row">5 Seats</th><td><span class="column" aria-hidden="true">TextExpander (3-Yr)</span>$1,800</td><td><span class="column" aria-hidden="true">Slashtype Flat-Rate (3-Yr)</span>$720 ($240/yr flat)</td><td><span class="column" aria-hidden="true">3-Year Savings</span>$1,080 (60.0%)</td></tr>
+<tr><th scope="row">10 Seats</th><td><span class="column" aria-hidden="true">TextExpander (3-Yr)</span>$3,600</td><td><span class="column" aria-hidden="true">Slashtype Flat-Rate (3-Yr)</span>$720 ($240/yr flat)</td><td><span class="column" aria-hidden="true">3-Year Savings</span>$2,880 (80.0%)</td></tr>
+<tr><th scope="row">25 Seats</th><td><span class="column" aria-hidden="true">TextExpander (3-Yr)</span>$9,000</td><td><span class="column" aria-hidden="true">Slashtype Flat-Rate (3-Yr)</span>$720 ($240/yr flat)</td><td><span class="column" aria-hidden="true">3-Year Savings</span>$8,280 (92.0%)</td></tr>
 </tbody></table>
 <h2>Quick CLI Conversion</h2>
 <pre style="overflow:auto">curl -fsSLO https://raw.githubusercontent.com/founden-bot/textexpander-migration-kit/main/te_convert.py
