@@ -93,3 +93,11 @@ Clinicians charting in **SimplePractice, JaneApp, TherapyNotes, Practice Better,
 - **Local-only Mac clinical guide & 20 zero-PHI templates (SOAP, DAP, BIRP, GIRP, MSE, telehealth log, intake, after-visit summary):** [slashtype.co/clinical-notes-text-expander-mac](https://slashtype.co/clinical-notes-text-expander-mac?utm_source=github-te-kit)
 - **No account needed on 1 Mac:** Up to 20 templates stay locally on your Mac in `own.json` (unlimited local-only via Setapp), or $39 once for life (5 computers) / $240/year flat for group practices (25 computers).
 - **HIPAA note:** Never keep patient names or PHI in snippet files. Slashtype does not sign BAAs; keep blank shells only and type patient details inside your EHR.
+
+## 2027 Renewal Comparison & Interactive 20-Snippet Role Packs
+
+- **TextExpander vs Raycast Pro vs Slashtype (2027):** https://slashtype.co/textexpander-vs-raycast-snippets
+- **January 2027 SaaS Renewal Calculator:** https://slashtype.co/savings-calculator
+- **Technical Recruiters & Hiring (20 messages):** https://slashtype.co/recruiting-text-expander-mac
+- **Executive Assistants & Chiefs of Staff (20 templates):** https://slashtype.co/executive-assistant-text-expander-mac
+- **Multilingual Customer Success (20 templates, EN/DE/FR/ES/NL/JA):** https://slashtype.co/multilingual-customer-success-text-expander-mac
