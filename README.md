@@ -85,3 +85,11 @@ Your imported snippets sync across one flat-rate library (**20 snippets free off
 ## Slashtype Across Every Editor, Browser & Desktop
 
 One Slashtype library ($39 once for up to 5 computers, or $240/year flat for 25-computer teams) syncs across [macOS](https://slashtype.co), [Windows](https://slashtype.co/windows), [Edge & Firefox](https://slashtype.co/browser-extension), [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=slashtype.slashtype), [JetBrains IDEs](https://slashtype.co/jetbrains), [Sublime Text](https://slashtype.co/sublime), [Neovim](https://slashtype.co/neovim), [Emacs](https://slashtype.co/emacs), [Slack](https://slashtype.co/slack), [Zendesk](https://slashtype.co/zendesk), and [Intercom](https://slashtype.co/intercom).
+
+## Private-Practice Therapists & Clinicians Leaving TextExpander
+
+Clinicians charting in **SimplePractice, JaneApp, TherapyNotes, Practice Better, or Elation** on Mac can export their non-PHI clinical dot-phrases from TextExpander as CSV and convert them locally in the browser (nothing uploaded until saved):
+
+- **Local-only Mac clinical guide & 20 zero-PHI templates (SOAP, DAP, BIRP, GIRP, MSE, telehealth log, intake, after-visit summary):** [slashtype.co/clinical-notes-text-expander-mac](https://slashtype.co/clinical-notes-text-expander-mac?utm_source=github-te-kit)
+- **No account needed on 1 Mac:** Up to 20 templates stay locally on your Mac in `own.json` (unlimited local-only via Setapp), or $39 once for life (5 computers) / $240/year flat for group practices (25 computers).
+- **HIPAA note:** Never keep patient names or PHI in snippet files. Slashtype does not sign BAAs; keep blank shells only and type patient details inside your EHR.
