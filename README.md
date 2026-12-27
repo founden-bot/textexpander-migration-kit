@@ -4,9 +4,10 @@ Before switching, [check a TextExpander CSV or group file in your browser](https
 
 Open-source CLI converters, format mapping tables, and 3-year Team Renewal Total Cost of Ownership (TCO) data for individuals and Mac teams migrating off TextExpander's per-seat subscription pricing.
 
+- **In the Mac app, without an account:** open Slashtype, choose File > Import Existing Snippets and drop your TextExpander export there. You see every abbreviation before anything is added, and the file stays on your Mac.
 - **Web Converter (no install):** [slashtype.co/snippet-converter](https://slashtype.co/snippet-converter?utm_source=github-te-kit)
 - **TextExpander Alternative Comparison:** [slashtype.co/textexpander-alternative](https://slashtype.co/textexpander-alternative?utm_source=github-te-kit)
-- **What 20 text expanders cost, how many computers a licence covers and how they sync (each price read on the maker's own page, 27 Dec 2026, CSV and JSON):** https://github.com/founden-bot/mac-text-expander-benchmarks-2027
+- **What 21 text expanders cost, how many computers a licence covers and how they sync (each price read on the maker's own page, 27 Dec 2026, CSV and JSON):** https://github.com/founden-bot/mac-text-expander-benchmarks-2027
 - **Flat-Rate Team Plan ($240/yr for up to 25 Macs):** [slashtype.co/teams](https://slashtype.co/teams?utm_source=github-te-kit)
 - **Direct Notarized Mac App (.dmg):** [Download Slashtype for Mac](https://slashtype.co/download/Slashtype.dmg) (or `brew install --cask founden-bot/slashtype/slashtype`)
 
