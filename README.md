@@ -103,3 +103,12 @@ Clinicians charting in **SimplePractice, JaneApp, TherapyNotes, Practice Better,
 - **Technical Recruiters & Hiring (20 messages):** https://slashtype.co/recruiting-text-expander-mac
 - **Executive Assistants & Chiefs of Staff (20 templates):** https://slashtype.co/executive-assistant-text-expander-mac
 - **Multilingual Customer Success (20 templates, EN/DE/FR/ES/NL/JA):** https://slashtype.co/multilingual-customer-success-text-expander-mac
+
+## 8 Complete Role Desk Bundles (210 CC BY 4.0 Shortcuts, 25–28 per Role)
+
+- **Developer & Engineering Desk (26):** `/devpr`, `/devlgtm`, `/devrepro`, `/devinc`, `/devsql`, `/devk8s`, `/devadr`, `/devoncl` → [Preview & 1-click import](https://slashtype.co/snippet-packs/complete-developer-desk?utm_source=github&utm_medium=readme)
+- **Customer Support Desk (28):** `/received`, `/details`, `/vipack`, `/bugfix`, `/outageok`, `/csat` → [Preview & 1-click import](https://slashtype.co/snippet-packs/complete-support-desk?utm_source=github&utm_medium=readme)
+- **Sales & Recruiting Desk (26):** `/sintro`, `/swarm`, `/sbump`, `/sdisco`, `/srecap`, `/smap` → [Preview & 1-click import](https://slashtype.co/snippet-packs/complete-sales-recruiting?utm_source=github&utm_medium=readme)
+- **Accounting, Tax & Bookkeeping Desk (28):** `/taxeng`, `/taxorg`, `/taxw2`, `/tax1099`, `/taxk1` → [Preview & 1-click import](https://slashtype.co/snippet-packs/complete-accounting-tax-desk?utm_source=github&utm_medium=readme)
+- **Browser-local importer (TextExpander CSV, Raycast JSON, Alfred, Espanso, Text Blaze — no account needed to test):** [slashtype.co/import-snippets](https://slashtype.co/import-snippets?utm_source=github&utm_medium=readme)
+- **Zero-subscription pricing:** Free forever (20 snippets on 1 computer); **$39 once for life** (**$19 New Year offer through Jan 31, 2027** at [slashtype.co/deal/newyear](https://slashtype.co/deal/newyear?utm_source=github&utm_medium=readme)) across up to 5 Macs & Windows PCs, or **$99/yr flat** for 10-computer teams ([slashtype.co/switch](https://slashtype.co/switch?utm_source=github&utm_medium=readme)).
